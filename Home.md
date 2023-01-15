@@ -1,0 +1,28 @@
+# 👑 Rule
+- 스터디 모임은 매주 일요일 오전 7 시 30 분 진행
+- 모임을 가질 때마다 [Wiki](https://github.com/For-Wishes/2023CS-Study/wiki) 작성
+- 일주일에 3 번 이상 CS 주제 학습
+- 학습한 CS 주제는 노션에 정리 후 GitHub 자신의 폴더에 업로드
+- 학습한 내용은 5~10 분 발표 분량을 준비해서 알려 주듯이 설명
+- 규칙 미준수 시 상의 후 합의
+
+## ✨ Commit Message
+> Docs : 문서 작성  
+Edit : 문서 수정
+> 
+
+- Github commit 양식 : [Type | 대주제] 소주제
+
+## 👩‍💻 Member
+Name | GitHub
+-- | --
+두소원 | [@sw0610](https://github.com/sw0610)
+박상희 | [@C0012S](https://github.com/C0012S)
+
+# **📚** Subject
+📅 2023/01 Study
+날짜 | 분류
+-- | --
+2023-01-15 | 좋은 코드란 무엇인가?
+2023-01-15 | 객체 지향 프로그래밍이란 무엇인가?
+2023-01-15 | TDD(Test Driven Development)란 무엇이며 어떠한 장점이 있는가?
